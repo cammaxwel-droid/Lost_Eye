@@ -8,3 +8,9 @@ updates:
       time: '08:00'
       timezone: Australia/Sydney
     open-pull-requests-limit: 5
+    groups:
+      # CodeQL refuses to run if init and analyze are on different versions,
+      # so they must always be bumped together in a single PR.
+      codeql-action:
+        patterns:
+          - 'github/codeql-action*'
