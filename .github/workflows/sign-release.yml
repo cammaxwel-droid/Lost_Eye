@@ -16,7 +16,7 @@ jobs:
       signing-request-web-url: ${{ steps.submit-signing.outputs['signing-request-web-url'] }}
     steps:
       - name: Check out source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Build native player
         shell: pwsh
