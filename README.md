@@ -55,17 +55,3 @@ Developer tools are needed only to build source. The executable needs none of th
 The native portable ZIP contains one app EXE, setup/uninstall launchers, documentation, build records, and matching native source archive. Extract it and run the EXE without installing developer tools. Windows supplies the media components; Microsoft runtime code is linked into the EXE.
 
 The current branch contains the native player only. Earlier implementations and their original notices remain together in [Git history](https://github.com/cammaxwel-droid/Lost_Eye/tree/1701f1e701325eddfdd307e0e32abe8978a554a2/legacy). Use the root **Build Lost Eye.cmd** for the current player. For security reports and supported versions, see [SECURITY.md](SECURITY.md).
-
-## License
-
-Native 0.3.4 is released under the [GNU General Public License, version 2 or (at your option) any later version](LICENSE) (GPL-2.0-or-later), an OSI-approved open-source license. See [LICENSING.md](LICENSING.md) for earlier release rights and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for the current component inventory. Original duck assets and the generation record remain unchanged.
-
-## Code signing policy
-
-Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).
-
-- Authors and reviewers: repository maintainers with write access to this repository. Changes from outside that group are reviewed before merge.
-- Approvers: the repository owner, who approves each signing request before release.
-- Privacy: This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it. Windows media components, graphics drivers and the graphics device are supplied by the operating system and have their own privacy terms.
-
-The release workflows submit builds to SignPath.io and download the signed EXE after approval; setup is recorded in [SIGNING.md](SIGNING.md). Binaries you build locally are unsigned unless you sign them yourself.
